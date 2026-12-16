@@ -1,0 +1,11 @@
+{
+  "front": {
+    "title": "範例設計",
+    "subtitles": ["範例營造有限公司", "範例建築師事務所", "範例室內裝修設計有限公司"],
+    "brand": "EXAMPLE STUDIO"
+  },
+  "back": {
+    "address": "台北市 範例區 範例路 1 號",
+    "website": "example.com"
+  }
+}
